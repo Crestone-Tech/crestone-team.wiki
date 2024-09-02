@@ -1,1 +1,3 @@
-<a href="/wiki/DB-Hosting:-Features-and-Pricing">DB</a>
+- Home
+- Hosting
+  - <a href="/DB-Hosting:-Features-and-Pricing">DB</a>
