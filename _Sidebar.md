@@ -1,12 +1,6 @@
 # Sidebar
 
 - Home
-- Getting Started
-- API Reference
-  - Authentication
+- Hosting
+  - DB
   - Endpoints
-- Guides
-  - Installation
-  - Usage
-- FAQ
-- Contact
