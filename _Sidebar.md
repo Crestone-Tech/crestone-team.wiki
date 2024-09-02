@@ -2,5 +2,4 @@
 
 - Home
 - Hosting
-  - DB
-  - Endpoints
+  - [DB](DB-Hosting:-Features-and-Pricing)
