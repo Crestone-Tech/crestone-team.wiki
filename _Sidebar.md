@@ -2,4 +2,4 @@
 
 - Home
 - Hosting
-  - [DB](DB-Hosting:-Features-and-Pricing)
+  - <a href="DB-Hosting:-Features-and-Pricing">DB</a>
