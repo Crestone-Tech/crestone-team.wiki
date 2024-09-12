@@ -1,4 +1,4 @@
-23 years into working in software development, I can still type and sit up straight. Here's what works for me:
+23 years into working in software development, I can still type and sit up straight, and I've never had surgery on my wrists or neck, and I don't wear wrist braces. Woohoo! Here's what works for me:
 
 ## Chair
 - Exercise-ball style
