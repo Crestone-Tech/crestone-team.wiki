@@ -33,4 +33,4 @@ Adjustable height monitor/keyboard stand like [this one](https://www.amazon.com/
 Two monitors force problematic choices. Either
 - Two monitors with the gap in the center. Your chin will never point straight forward, so your neck will never be fully relaxed. Eeek.
 - Two monitors with the main one centered and the second off to the side: okay when you're looking at the main monitor, but your neck will be twisted when looking at the other.
-The ultrawide, single
+- The ultrawide, single monitor gives you lots of screen real estate without habitually craning your neck.
